@@ -89,7 +89,7 @@ Source1:        merged.config
 
 %build
     %make_build EXTRAVERSION=-%{_krel} all
-    # %make_build -C tools/bpf/bpftool vmlinux.h feature-clang-bpf-co-re=1
+    %make_build -C tools/bpf/bpftool vmlinux.h feature-clang-bpf-co-re=1
 
 %install
     echo "Installing the kernel image..."
