@@ -2,4 +2,4 @@
 
 Tested on:
 
-- ???
+- kukui (soon)
