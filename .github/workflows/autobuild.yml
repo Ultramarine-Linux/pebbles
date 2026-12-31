@@ -42,7 +42,7 @@ jobs:
         version: ["rawhide"]
         pkg: ${{ fromJson(needs.manifest.outputs.build_matrix) }}
       fail-fast: false
-    runs-on: ${{ matrix.pkg.arch == 'aarch64' && 'ubuntu-22.04-arm' || 'ubuntu-22.04' }}
+    runs-on: ${{ matrix.pkg.arch == 'aarch64' && format('cirun-arm64-lg--{0}', github.run_id) || format('cirun-x86-64-lg--{0}', github.run_id) }}
     container:
       image: ghcr.io/ultramarine-linux/builder:um${{ matrix.version }}
       options: --cap-add=SYS_ADMIN --privileged
