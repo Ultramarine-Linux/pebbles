@@ -1,5 +1,5 @@
 %global flavor mt81
-#.
+
 Source1000: kernel-fyra.inc
 
 Patch1:     mt8183-fix-bluetooth.patch
