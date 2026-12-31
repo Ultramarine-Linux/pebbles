@@ -16,7 +16,7 @@
 %define _basekver 7.3
 %define _stablekver 11
 
-%define _fyra_release 1
+%define _fyra_release 2
 
 %define _rpmver %{version}-%{release}
 # Suffix after the kernel version, ex. 1.fyra.fc45.aarch64+mt81
